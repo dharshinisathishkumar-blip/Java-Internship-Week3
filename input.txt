@@ -1,0 +1,4 @@
+
+Java is a programming language.
+Java is easy to learn.
+Programming is interesting.

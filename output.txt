@@ -1,0 +1,9 @@
+a : 1
+java : 2
+learn : 1
+interesting : 1
+is : 3
+language : 1
+to : 1
+easy : 1
+programming : 2
